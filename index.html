@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Demelyn Concepcion — Portfolio</title>
+
+  <!-- Font (Space Grotesk) -->
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- App script (populates content from data.json) -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page">
+
+    <!-- HEADER (full-width card) -->
+    <header class="header-card" role="banner">
+      <div class="avatar-box" aria-hidden="true">
+        <!-- Put your avatar image in the same folder and name it avatar.png -->
+        <img id="avatar" src="avatar.png" alt="Demelyn Concepcion">
+      </div>
+
+      <div class="head-info">
+        <h1 id="name" class="fade-in">Demelyn Concepcion</h1>
+        <p id="subtitle" class="subtitle fade-in">AI-First Software Engineer · Web Developer · IT Student</p>
+
+        <div class="contact-row">
+          <span class="contact-item">📍 <span id="location">P-6, San Isidro, Damulog, Bukidnon</span></span>
+          <span class="contact-item">✉️ <a id="email" href="mailto:demelynconcepcion02052005@gmail.com">demelynconcepcion02052005@gmail.com</a></span>
+          <span class="contact-item">📞 <span id="phone">09702409812</span></span>
+        </div>
+
+        <div class="links-row">
+          <a id="facebook" href="https://www.facebook.com/share/17FPmnxVqp/" target="_blank" rel="noopener">Facebook</a>
+          <a id="github" href="https://github.com/concepciondemelyn332-dotcom" target="_blank" rel="noopener">GitHub</a>
+          <a class="resume-btn" href="Demelyn Concepcion Resume.pdf" download>📄 Download Résumé</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- TOP NAV (small links for quick scroll) -->
+    <nav class="top-nav" aria-label="Primary navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Core Skills</a>
+      <a href="#tech">Tech Stack</a>
+      <a href="#education">Education</a>
+      <a href="#experience">Experience</a>
+    </nav>
+
+    <!-- MAIN GRID (two-column layout like sample) -->
+    <main class="main-grid" role="main">
+
+      <!-- LEFT TOP: About -->
+      <section id="about" class="panel about" aria-labelledby="about-heading">
+        <h2 id="about-heading">About Me</h2>
+        <p id="about-text"></p>
+      </section>
+
+      <!-- RIGHT TOP: Core Skills -->
+      <aside id="skills" class="panel skills-panel" aria-labelledby="skills-heading">
+        <h2 id="skills-heading">Core Skills (2025 Edition)</h2>
+        <div id="skills-list"></div>
+      </aside>
+
+      <!-- LEFT MIDDLE: Tech Stack -->
+      <section id="tech" class="panel tech-panel" aria-labelledby="tech-heading">
+        <h2 id="tech-heading">Tech Stack</h2>
+        <div id="tech-grid" class="tech-grid"></div>
+      </section>
+
+      <!-- RIGHT MIDDLE: Education + Achievements -->
+      <aside id="education" class="panel right-panel" aria-labelledby="education-heading">
+        <h2 id="education-heading">Education</h2>
+        <div id="education-list"></div>
+
+        <h2 style="margin-top:18px">Achievements</h2>
+        <div id="achievements-list"></div>
+      </aside>
+
+      <!-- BOTTOM: Experience (full width) -->
+      <section id="experience" class="panel experience-panel" aria-labelledby="experience-heading">
+        <h2 id="experience-heading">Experience</h2>
+        <div id="experience-list"></div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+      <small>© 2025 | Designed & Developed by Demelyn Concepcion️ — open <code>data.json</code> to edit content</small>
+    </footer>
+
+  </div>
+</body>
+</html>
